@@ -1,0 +1,15 @@
+{
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2025-11-25 18:07:00 -0500"
+    },
+    "done": true
+  },
+  "parcool:grant_parcool_guide": {
+    "criteria": {
+      "tick": "2025-11-25 18:07:00 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 2975
+}

@@ -1,0 +1,121 @@
+[11-25 21:02:13]: [INFO] Created column 'regdate' and set the current timestamp, 1764104533924, to all 0 rows
+[11-25 21:02:13]: [INFO] SQLite Setup finished
+[11-25 21:02:14]: [INFO] No supported permissions system found! Permissions are disabled!
+[11-25 21:02:15]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[11-25 21:02:15]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[11-25 21:02:16]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[11-25 21:02:16]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[11-25 21:02:16]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[11-25 21:02:16]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[11-25 21:02:16]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:344)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:259)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:213)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftTask.run(CraftTask.java:77)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:54)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+[11-25 21:02:17]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[11-25 21:07:04]: [INFO] SQLite Setup finished
+[11-25 21:07:05]: [INFO] No supported permissions system found! Permissions are disabled!
+[11-25 21:07:05]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[11-25 21:07:06]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[11-25 21:07:08]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[11-25 21:07:08]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[11-25 21:07:08]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[11-25 21:07:08]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[11-25 21:07:08]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:344)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:259)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:213)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftTask.run(CraftTask.java:77)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:54)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+[11-25 21:07:15]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[11-25 21:53:44]: [INFO] SQLite Setup finished
+[11-25 21:53:44]: [INFO] No supported permissions system found! Permissions are disabled!
+[11-25 21:53:45]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[11-25 21:53:45]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[11-25 21:53:45]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[11-25 21:53:45]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[11-25 21:53:45]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[11-25 21:53:46]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[11-25 21:53:46]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:344)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:259)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:213)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftTask.run(CraftTask.java:77)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:54)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+[11-25 21:59:19]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[11-25 22:29:26]: [INFO] SQLite Setup finished
+[11-25 22:29:26]: [INFO] No supported permissions system found! Permissions are disabled!
+[11-25 22:29:27]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[11-25 22:29:27]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[11-25 22:29:28]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[11-25 22:29:28]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[11-25 22:29:28]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[11-25 22:29:28]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[11-25 22:29:28]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:344)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:259)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:213)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftTask.run(CraftTask.java:77)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:54)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+[11-25 22:40:11]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[11-25 23:17:05]: [INFO] SQLite Setup finished
+[11-25 23:17:05]: [INFO] No supported permissions system found! Permissions are disabled!
+[11-25 23:17:06]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[11-25 23:17:06]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[11-25 23:17:07]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[11-25 23:17:07]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[11-25 23:17:07]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[11-25 23:17:07]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[11-25 23:17:07]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:344)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:259)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:213)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftTask.run(CraftTask.java:77)
+	at TRANSFORMER/forge@40.3.10/org.bukkit.craftbukkit.v1_18_R2.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:54)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+[11-25 23:17:07]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!

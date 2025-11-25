@@ -1,0 +1,636 @@
+2025-11-25 23:13:53,237 [32mINFO [m [m[main][m [mc.m.m.Launcher.main(76)[m: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 40.3.10, --fml.mcVersion, 1.18.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220404.173914, nogui]
+2025-11-25 23:13:53,241 [32mINFO [m [m[main][m [mc.m.m.Launcher.<init>(51)[m: ModLauncher 9.1.3+9.1.3+main.9b69c82a starting: java version 17.0.17 by Ubuntu
+2025-11-25 23:13:55,616 [32mINFO [m [m[main][m [mmixin.info(97)[m: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspaces/ptrsrvr/servidor_minecraft/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2316!/ Service=ModLauncher Env=SERVER
+2025-11-25 23:13:56,811 [32mINFO [m [m[main][m [mn.m.f.l.m.JarInJarDependencyLocator.scanMods(55)[m: Found 6 dependencies adding them to mods collection
+2025-11-25 23:13:59,602 [32mINFO [m [m[main][m [mmixin.info(97)[m: Compatibility level set to JAVA_17
+2025-11-25 23:13:59,719 [32mINFO [m [m[main][m [mc.m.m.LaunchServiceHandler.launch(52)[m: Launching target 'forgeserver' with arguments [nogui]
+2025-11-25 23:13:59,766 [33mWARN [m [m[main][m [mmixin.warn(132)[m: Reference map 'insanelib.refmap.json' for insanelib.mixins.json could not be read. If this is a development environment you can ignore this message
+2025-11-25 23:13:59,788 [33mWARN [m [m[main][m [mmixin.warn(132)[m: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
+2025-11-25 23:13:59,810 [33mWARN [m [m[main][m [mmixin.warn(132)[m: Reference map 'cristellib-common-refmap.json' for cristellib-common.mixins.json could not be read. If this is a development environment you can ignore this message
+2025-11-25 23:13:59,812 [33mWARN [m [m[main][m [mmixin.warn(132)[m: Reference map 'cristellib-forge-refmap.json' for cristellib.mixins.json could not be read. If this is a development environment you can ignore this message
+2025-11-25 23:14:00,740 [32mINFO [m [m[main][m [mterralith.createConfig(43)[m: No config file detected. Creating one...
+2025-11-25 23:14:00,746 [32mINFO [m [m[main][m [mterralith.getMode(17)[m: Overriding config for 'terrablender_compatibility': FALSE (Terrablender not installed)
+2025-11-25 23:14:00,748 [32mINFO [m [m[main][m [mterralith.createConfig(43)[m: No config file detected. Creating one...
+2025-11-25 23:14:00,750 [32mINFO [m [m[main][m [mterralith.getCursed(38)[m: Overriding config for 'cursed_skylands': NONE (Terrablender not installed)
+2025-11-25 23:14:00,771 [33mWARN [m [m[main][m [mmixin.warn(132)[m: Error loading class: vazkii/neat/HealthBarRenderer (java.lang.ClassNotFoundException: vazkii.neat.HealthBarRenderer)
+2025-11-25 23:14:00,772 [33mWARN [m [m[main][m [mmixin.log(107)[m: @Mixin target vazkii.neat.HealthBarRenderer was not found autoleveling.mixins.json:neat/HealthBarRendererMixin
+2025-11-25 23:14:01,018 [32mINFO [m [m[main][m [mMixinExtras|Service.info(97)[m: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.6).
+2025-11-25 23:14:09,980 [32mINFO [m [m[modloading-worker-0][m [mcoroutil.log(18)[m: forge loader environment detected
+2025-11-25 23:14:10,475 [32mINFO [m [m[modloading-worker-0][m [md.a.n.f.NetworkManagerImpl.registerC2SReceiver(169)[m: Registering C2S receiver with id architectury:sync_ids
+2025-11-25 23:14:10,493 [32mINFO [m [m[modloading-worker-0][m [mhordes.logInfo(37)[m: Trying to load common config
+2025-11-25 23:14:10,507 [32mINFO [m [m[modloading-worker-0][m [mhordes.logInfo(37)[m: Trying to load client config
+2025-11-25 23:14:10,516 [32mINFO [m [m[modloading-worker-0][m [mterralith.<init>(32)[m: Terrablender not detected
+2025-11-25 23:14:10,525 [32mINFO [m [m[modloading-worker-0][m [mterralith.init(24)[m: Datapack registered with CristelLib
+2025-11-25 23:14:10,530 [32mINFO [m [m[modloading-worker-0][m [mhordes.logInfo(37)[m: Config files are up to date, skipping data/asset generation
+2025-11-25 23:14:10,767 [32mINFO [m [m[modloading-worker-0][m [mn.m.c.ForgeMod.<init>(143)[m: Forge mod loading, version 40.3.10, for MC 1.18.2 with MCP 20220404.173914
+2025-11-25 23:14:10,768 [32mINFO [m [m[modloading-worker-0][m [mn.m.c.MinecraftForge.initialize(41)[m: MinecraftForge v40.3.10 Initialized
+2025-11-25 23:14:10,773 [32mINFO [m [m[modloading-worker-0][m [md.a.n.f.NetworkManagerImpl.registerC2SReceiver(169)[m: Registering C2S receiver with id walkietalkie:updatewalkietalkie_c2s
+2025-11-25 23:14:10,774 [32mINFO [m [m[modloading-worker-0][m [md.a.n.f.NetworkManagerImpl.registerC2SReceiver(169)[m: Registering C2S receiver with id walkietalkie:updatespeaker_c2s
+2025-11-25 23:14:10,775 [32mINFO [m [m[modloading-worker-0][m [md.a.n.f.NetworkManagerImpl.registerC2SReceiver(169)[m: Registering C2S receiver with id walkietalkie:activatekeypressed_c2s
+2025-11-25 23:14:10,871 [32mINFO [m [m[modloading-worker-0][m [mc.m.MohistMC.init(17)[m: EventDispatcherRegistry initialized
+2025-11-25 23:14:11,827 [32mINFO [m [m[modloading-worker-0][m [mCristel Lib.dumpDirect(134)[m: dumping Runtime Pack's assets and data
+2025-11-25 23:14:13,698 [32mINFO [m [m[main][m [mn.m.r.GameData.checkPrefix(946)[m: Potentially Dangerous alternative prefix `minecraft` for name `hanging_roots`, expected `immersive_weathering`. This could be a intended override, but in most cases indicates a broken mod.
+2025-11-25 23:14:14,869 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.onModConfigLoading(134)[m: Loading the EZVCSurvival configuration (initial load)...
+2025-11-25 23:14:14,871 [33mWARN [m [m[main][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: animal_hurts=entity.cow.hurt,entity.pig.hurt,entity.sheep.hurt,entity.chicken.hurt,entity.rabbit.hurt
+2025-11-25 23:14:14,875 [33mWARN [m [m[main][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: hostile_hurts=entity.zombie.hurt,entity.skeleton.hurt,entity.creeper.hurt,entity.spider.hurt
+2025-11-25 23:14:14,876 [33mWARN [m [m[main][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: fire_sounds=block.fire.ambient,block.fire.extinguish,item.firecharge.use
+2025-11-25 23:14:14,876 [33mWARN [m [m[main][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: explosive_sounds=entity.generic.explode,entity.creeper.primed,entity.tnt.primed
+2025-11-25 23:14:14,876 [33mWARN [m [m[main][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: anvil_sounds=block.anvil.break,block.anvil.use,block.anvil.place
+2025-11-25 23:14:14,882 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: pistol -> speed: 1.0, range: 3.8
+2025-11-25 23:14:14,882 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: sniper -> speed: 1.0, range: 8.0
+2025-11-25 23:14:14,883 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rifle -> speed: 1.0, range: 6.5
+2025-11-25 23:14:14,883 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: shotgun -> speed: 1.0, range: 4.8
+2025-11-25 23:14:14,883 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: smg -> speed: 1.0, range: 3.0
+2025-11-25 23:14:14,884 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rpg -> speed: 1.0, range: 10.0
+2025-11-25 23:14:14,884 [32mINFO [m [m[main][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: mg -> speed: 1.0, range: 4.0
+2025-11-25 23:14:14,885 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.onModConfigReloading(142)[m: Reloading the EZVCSurvival configuration...
+2025-11-25 23:14:14,886 [33mWARN [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: animal_hurts=entity.cow.hurt,entity.pig.hurt,entity.sheep.hurt,entity.chicken.hurt,entity.rabbit.hurt
+2025-11-25 23:14:14,887 [33mWARN [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: hostile_hurts=entity.zombie.hurt,entity.skeleton.hurt,entity.creeper.hurt,entity.spider.hurt
+2025-11-25 23:14:14,887 [33mWARN [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: fire_sounds=block.fire.ambient,block.fire.extinguish,item.firecharge.use
+2025-11-25 23:14:14,888 [33mWARN [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: explosive_sounds=entity.generic.explode,entity.creeper.primed,entity.tnt.primed
+2025-11-25 23:14:14,889 [33mWARN [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: anvil_sounds=block.anvil.break,block.anvil.use,block.anvil.place
+2025-11-25 23:14:14,889 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: pistol -> speed: 1.0, range: 3.8
+2025-11-25 23:14:14,890 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: sniper -> speed: 1.0, range: 8.0
+2025-11-25 23:14:14,891 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rifle -> speed: 1.0, range: 6.5
+2025-11-25 23:14:14,891 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: shotgun -> speed: 1.0, range: 4.8
+2025-11-25 23:14:14,892 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: smg -> speed: 1.0, range: 3.0
+2025-11-25 23:14:14,892 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rpg -> speed: 1.0, range: 10.0
+2025-11-25 23:14:14,892 [32mINFO [m [m[Thread-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: mg -> speed: 1.0, range: 4.0
+2025-11-25 23:14:15,058 [32mINFO [m [m[modloading-worker-0][m [mlostcities.setupProfiles(362)[m: Creating standard profiles into 'config/lostcities/profiles'
+2025-11-25 23:14:15,160 [32mINFO [m [m[modloading-worker-0][m [mlostcities.setupProfiles(388)[m: Reading existing profiles from 'config/lostcities/profiles'
+2025-11-25 23:14:15,201 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Compatibility version 20
+2025-11-25 23:14:15,203 [33mWARN [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: animal_hurts=entity.cow.hurt,entity.pig.hurt,entity.sheep.hurt,entity.chicken.hurt,entity.rabbit.hurt
+2025-11-25 23:14:15,213 [33mWARN [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: hostile_hurts=entity.zombie.hurt,entity.skeleton.hurt,entity.creeper.hurt,entity.spider.hurt
+2025-11-25 23:14:15,213 [33mWARN [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: fire_sounds=block.fire.ambient,block.fire.extinguish,item.firecharge.use
+2025-11-25 23:14:15,213 [33mWARN [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: explosive_sounds=entity.generic.explode,entity.creeper.primed,entity.tnt.primed
+2025-11-25 23:14:15,214 [33mWARN [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadSoundGroups(213)[m: Error parsing multipliers in the entry: anvil_sounds=block.anvil.break,block.anvil.use,block.anvil.place
+2025-11-25 23:14:15,214 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: pistol -> speed: 1.0, range: 3.8
+2025-11-25 23:14:15,217 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: sniper -> speed: 1.0, range: 8.0
+2025-11-25 23:14:15,218 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rifle -> speed: 1.0, range: 6.5
+2025-11-25 23:14:15,218 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: shotgun -> speed: 1.0, range: 4.8
+2025-11-25 23:14:15,221 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: smg -> speed: 1.0, range: 3.0
+2025-11-25 23:14:15,222 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: rpg -> speed: 1.0, range: 10.0
+2025-11-25 23:14:15,222 [32mINFO [m [m[modloading-worker-0][m [mc.a.e.EZVCSurvival.loadGunTypeModifiers(307)[m: Loaded modifier for gun: mg -> speed: 1.0, range: 4.0
+2025-11-25 23:14:15,425 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Loading plugins
+2025-11-25 23:14:15,445 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Loaded 2 plugin(s)
+2025-11-25 23:14:15,447 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Initializing plugins
+2025-11-25 23:14:15,468 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Initialized 2 plugin(s)
+2025-11-25 23:14:15,473 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Registering events for 'walkietalkie'
+2025-11-25 23:14:15,474 [32mINFO [m [m[modloading-worker-0][m [mvoicechat.log(53)[m: [voicechat] Registering events for 'ezvcsurvival'
+2025-11-25 23:14:15,584 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+2025-11-25 23:14:15,585 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+2025-11-25 23:14:15,585 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:reload_state for minecraft:living_entity
+2025-11-25 23:14:15,585 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+2025-11-25 23:14:15,585 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+2025-11-25 23:14:15,585 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:is_aiming for minecraft:living_entity
+2025-11-25 23:14:15,586 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:sprint_time for minecraft:living_entity
+2025-11-25 23:14:15,586 [32mINFO [m [m[main][m [mtacz.registerDataKey(84)[m: Registered synced data key tacz:is_bolting for minecraft:living_entity
+2025-11-25 23:14:20,681 [32mINFO [m [m[main][m [mc.m.a.y.YggdrasilAuthenticationService.<init>(72)[m: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+2025-11-25 23:14:20,891 [33mWARN [m [m[main][m [mn.m.c.ForgeHooks.readAdditionalLevelSaveData(1547)[m: The following mods have version differences that were not resolved:
+forge (version 40.3.11 -> 40.3.10)
+Things may not work well.
+2025-11-25 23:14:23,262 [33mWARN [m [m[main][m [mn.m.s.p.VanillaPackResources.m_182299_(58)[m: Assets URL 'union:/workspaces/ptrsrvr/servidor_minecraft/libraries/net/minecraft/server/1.18.2-20220404.173914/server-1.18.2-20220404.173914-srg.jar%2397!/assets/.mcassetsroot' uses unexpected schema
+2025-11-25 23:14:23,262 [33mWARN [m [m[main][m [mn.m.s.p.VanillaPackResources.m_182299_(58)[m: Assets URL 'union:/workspaces/ptrsrvr/servidor_minecraft/libraries/net/minecraft/server/1.18.2-20220404.173914/server-1.18.2-20220404.173914-srg.jar%2397!/data/.mcassetsroot' uses unexpected schema
+2025-11-25 23:14:38,383 [32mINFO [m [m[main][m [mn.m.s.MinecraftServer.m_129819_(1592)[m: Found new data pack /workspaces/ptrsrvr/servidor_minecraft/config/hordes, loading it automatically
+2025-11-25 23:14:38,386 [32mINFO [m [m[main][m [mn.m.s.MinecraftServer.m_129819_(1592)[m: Found new data pack Terralith, loading it automatically
+2025-11-25 23:14:38,387 [32mINFO [m [m[main][m [mn.m.s.MinecraftServer.m_129819_(1592)[m: Found new data pack tacz_pack/tacz, loading it automatically
+2025-11-25 23:14:48,086 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+2025-11-25 23:14:48,088 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+2025-11-25 23:14:48,098 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+2025-11-25 23:14:48,099 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+2025-11-25 23:14:48,101 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+2025-11-25 23:14:48,106 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [hordes, spawnWave, count] and [hordes, spawnWave, player] with inputs: [0, -123, 123]
+2025-11-25 23:14:48,111 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [hordes, spawnWave, player] and [hordes, spawnWave, count] with inputs: [0123]
+2025-11-25 23:14:48,112 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [hordes, start, length] and [hordes, start, player] with inputs: [0, -123, 123]
+2025-11-25 23:14:48,117 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [hordes, start, player] and [hordes, start, length] with inputs: [0123]
+2025-11-25 23:14:48,118 [33mWARN [m [m[main][m [mn.m.c.Commands.m_82107_(214)[m: Ambiguity between arguments [voicechat, join, group_id] and [voicechat, join, group_name] with inputs: [dd12be42-52a9-4a91-a8a1-11c01849e498]
+2025-11-25 23:15:00,099 [1;31mERROR[m [m[Worker-Main-5][m [mn.m.w.i.c.RecipeManager.m_5787_(77)[m: Parsing error loading recipe parcool:parcool_guide
+com.google.gson.JsonSyntaxException: Unknown item 'patchouli:guide_book'
+	at net.minecraftforge.common.crafting.CraftingHelper.getItem(CraftingHelper.java:155) ~[forge-1.18.2-40.3.10-universal.jar%23102!/:?]
+	at net.minecraftforge.common.crafting.CraftingHelper.getItemStack(CraftingHelper.java:181) ~[forge-1.18.2-40.3.10-universal.jar%23102!/:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe.m_151274_(ShapedRecipe.java:337) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.item.crafting.ShapelessRecipe$Serializer.m_6729_(ShapelessRecipe.java:108) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.item.crafting.ShapelessRecipe$Serializer.m_6729_(ShapelessRecipe.java:98) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraftforge.common.extensions.IForgeRecipeSerializer.fromJson(IForgeRecipeSerializer.java:23) ~[forge-1.18.2-40.3.10-universal.jar%23102!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.fromJson(RecipeManager.java:201) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.m_5787_(RecipeManager.java:67) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.m_5787_(RecipeManager.java:33) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10789_(SimplePreparableReloadListener.java:13) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2147) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance$1.m_10855_(SimpleReloadInstance.java:51) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance$1.m_6769_(SimpleReloadInstance.java:48) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1150) [?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) [?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) [?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) [?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) [?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) [?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) [?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) [?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) [?:?]
+2025-11-25 23:15:00,130 [32mINFO [m [m[Worker-Main-5][m [mn.m.w.i.c.RecipeManager.m_5787_(85)[m: Loaded 11 recipes
+2025-11-25 23:15:01,850 [1;31mERROR[m [m[Worker-Main-5][m [mn.m.w.l.s.l.LootTables.lambda$apply$0(58)[m: Couldn't parse loot table parcool:grant_parcool_guide
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'patchouli:guide_book'
+	at net.minecraft.util.GsonHelper.m_13866_(GsonHelper.java:130) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at net.minecraft.util.GsonHelper.m_13874_(GsonHelper.java:130) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.util.GsonHelper.m_13909_(GsonHelper.java:138) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:55) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.m_7267_(LootItem.java:40) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:151) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.m_5921_(LootPoolSingletonContainer.java:129) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:86) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.m_7561_(LootPoolEntryContainer.java:74) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:41) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:963) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:162) ~[gson-2.8.9.jar%2338!/:?]
+	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:448) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.util.GsonHelper.m_13836_(GsonHelper.java:456) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:190) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:187) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:41) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:963) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:162) ~[gson-2.8.9.jar%2338!/:?]
+	at net.minecraft.util.GsonHelper.m_13808_(GsonHelper.java:448) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.util.GsonHelper.m_13845_(GsonHelper.java:466) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:273) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:270) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:69) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:963) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1034) ~[gson-2.8.9.jar%2338!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1006) ~[gson-2.8.9.jar%2338!/:?]
+	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:888) ~[forge-1.18.2-40.3.10-universal.jar%23102!/:?]
+	at net.minecraft.world.level.storage.loot.LootTables.lambda$apply$0(LootTables.java:55) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.HashMap.forEach(HashMap.java:1421) ~[?:?]
+	at net.minecraft.world.level.storage.loot.LootTables.m_5787_(LootTables.java:53) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.world.level.storage.loot.LootTables.m_5787_(LootTables.java:18) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10789_(SimplePreparableReloadListener.java:13) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:726) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_10834_(SimpleReloadInstance.java:68) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompletion.claim(CompletableFuture.java:572) ~[?:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:714) ~[?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2147) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance$1.m_10855_(SimpleReloadInstance.java:51) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance$1.m_6769_(SimpleReloadInstance.java:48) ~[server-1.18.2-20220404.173914-srg.jar%2397!/:?]
+	at java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1150) [?:?]
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) [?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) [?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) [?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) [?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) [?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) [?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) [?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) [?:?]
+2025-11-25 23:15:02,737 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie as entity.minecraft.zombie with weight 35, min day 0 and max day 20
+2025-11-25 23:15:02,738 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie_villager as entity.minecraft.zombie_villager with weight 1, min day 0 and max day 20
+2025-11-25 23:15:02,738 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie_horse as entity.minecraft.zombie_horse with weight 3, min day 20 and max day 40
+2025-11-25 23:15:02,738 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:husk as entity.minecraft.husk with weight 40, min day 20 and max day 40
+2025-11-25 23:15:02,739 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:drowned as entity.minecraft.drowned with weight 3, min day 30 and max day 40
+2025-11-25 23:15:02,742 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zoglin as entity.minecraft.zoglin with weight 3, min day 40 and max day 40
+2025-11-25 23:15:02,743 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombified_piglin as entity.minecraft.zombified_piglin with weight 10, min day 40 and max day 0
+2025-11-25 23:15:02,743 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:husk as entity.minecraft.husk with weight 25, min day 50 and max day 0
+2025-11-25 23:15:02,743 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zoglin as entity.minecraft.zoglin with weight 3, min day 50 and max day 0
+2025-11-25 23:15:02,744 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie_horse as entity.minecraft.zombie_horse with weight 3, min day 50 and max day 0
+2025-11-25 23:15:02,744 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:default
+2025-11-25 23:15:02,744 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:drowned as entity.minecraft.drowned with weight 40, min day 0 and max day 20
+2025-11-25 23:15:02,744 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:drowned as entity.minecraft.drowned with weight 3, min day 30 and max day 40
+2025-11-25 23:15:02,745 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:drowned
+2025-11-25 23:15:02,745 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie as entity.minecraft.zombie with weight 20, min day 0 and max day 20
+2025-11-25 23:15:02,745 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:skeleton as entity.minecraft.skeleton with weight 10, min day 20 and max day 30
+2025-11-25 23:15:02,747 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:spider as entity.minecraft.spider with weight 15, min day 20 and max day 30
+2025-11-25 23:15:02,747 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:creeper as entity.minecraft.creeper with weight 5, min day 30 and max day 30
+2025-11-25 23:15:02,749 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:husk as entity.minecraft.husk with weight 20, min day 30 and max day 50
+2025-11-25 23:15:02,750 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:stray as entity.minecraft.stray with weight 10, min day 40 and max day 50
+2025-11-25 23:15:02,750 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:cave_spider as entity.minecraft.cave_spider with weight 10, min day 40 and max day 50
+2025-11-25 23:15:02,751 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:witch as entity.minecraft.witch with weight 5, min day 40 and max day 50
+2025-11-25 23:15:02,755 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:pillager as entity.minecraft.pillager with weight 10, min day 40 and max day 50
+2025-11-25 23:15:02,755 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombified_piglin as entity.minecraft.zombified_piglin with weight 10, min day 40 and max day 50
+2025-11-25 23:15:02,755 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie_horse as entity.minecraft.zombie_horse with weight 3, min day 40 and max day 50
+2025-11-25 23:15:02,755 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:wither_skeleton as entity.minecraft.wither_skeleton with weight 10, min day 50 and max day 0
+2025-11-25 23:15:02,756 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:phantom as entity.minecraft.phantom with weight 5, min day 50 and max day 50
+2025-11-25 23:15:02,757 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:vindicator as entity.minecraft.vindicator with weight 10, min day 50 and max day 50
+2025-11-25 23:15:02,759 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zoglin as entity.minecraft.zoglin with weight 5, min day 40 and max day 40
+2025-11-25 23:15:02,760 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:ravager as entity.minecraft.ravager with weight 5, min day 50 and max day 50
+2025-11-25 23:15:02,760 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:evoker as entity.minecraft.evoker with weight 5, min day 50 and max day 50
+2025-11-25 23:15:02,761 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:piglin_brute as entity.minecraft.piglin_brute with weight 10, min day 60 and max day 0
+2025-11-25 23:15:02,761 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:cave_spider as entity.minecraft.cave_spider with weight 15, min day 60 and max day 0
+2025-11-25 23:15:02,765 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie_horse as entity.minecraft.zombie_horse with weight 5, min day 60 and max day 0
+2025-11-25 23:15:02,765 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:ravager as entity.minecraft.ravager with weight 3, min day 60 and max day 0
+2025-11-25 23:15:02,765 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:phantom as entity.minecraft.phantom with weight 3, min day 60 and max day 0
+2025-11-25 23:15:02,766 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:mixed_mobs
+2025-11-25 23:15:02,766 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:pillager as entity.minecraft.pillager with weight 15, min day 0 and max day 0
+2025-11-25 23:15:02,767 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:vindicator as entity.minecraft.vindicator with weight 10, min day 0 and max day 0
+2025-11-25 23:15:02,769 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:witch as entity.minecraft.witch with weight 5, min day 20 and max day 0
+2025-11-25 23:15:02,770 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:ravager as entity.minecraft.ravager with weight 5, min day 30 and max day 40
+2025-11-25 23:15:02,770 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:evoker as entity.minecraft.evoker with weight 3, min day 40 and max day 40
+2025-11-25 23:15:02,770 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:illusioner as entity.minecraft.illusioner with weight 5, min day 50 and max day 0
+2025-11-25 23:15:02,771 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:ravager as entity.minecraft.ravager with weight 3, min day 50 and max day 0
+2025-11-25 23:15:02,771 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:ravager as entity.minecraft.ravager with weight 5, min day 50 and max day 0
+2025-11-25 23:15:02,774 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:illagers
+2025-11-25 23:15:02,775 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:skeleton as entity.minecraft.skeleton with weight 10, min day 0 and max day 20
+2025-11-25 23:15:02,775 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:skeleton as entity.minecraft.skeleton with weight 20, min day 0 and max day 30
+2025-11-25 23:15:02,775 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:skeleton_horse as entity.minecraft.skeleton_horse with weight 5, min day 20 and max day 50
+2025-11-25 23:15:02,776 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:stray as entity.minecraft.stray with weight 10, min day 20 and max day 0
+2025-11-25 23:15:02,776 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:wither_skeleton as entity.minecraft.wither_skeleton with weight 10, min day 40 and max day 0
+2025-11-25 23:15:02,776 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:skeleton_horse as entity.minecraft.skeleton_horse with weight 5, min day 40 and max day 0
+2025-11-25 23:15:02,779 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:skeletons
+2025-11-25 23:15:02,780 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded entity minecraft:zombie as entity.minecraft.zombie with weight 30, min day 0 and max day 0
+2025-11-25 23:15:02,781 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde table hordes:fallback
+2025-11-25 23:15:02,794 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: loaded horde script hordes:default
+2025-11-25 23:15:02,795 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading conversion tables
+2025-11-25 23:15:02,795 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading conversion table hordes:infection_conversions
+2025-11-25 23:15:02,802 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.horse to entity.minecraft.zombie_horse with chance of 0.65
+2025-11-25 23:15:02,802 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.piglin to entity.minecraft.zombified_piglin with chance of 0.75
+2025-11-25 23:15:02,806 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.piglin_brute to entity.minecraft.zombified_piglin{Attributes:[{Base:50.0f,Name:"generic.max_health"}],chat_name:"entity.hordes.ZombifiedPiglinBrute.name",texture:"hordes:textures/entity/zombified_piglin_brute.png"} with chance of 0.35
+2025-11-25 23:15:02,806 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.hoglin to entity.minecraft.zoglin with chance of 0.15
+2025-11-25 23:15:02,806 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.wandering_trader to entity.minecraft.zombie_villager{VillagerData:{type:"none"},chat_name:"entity.hordes.ZombieWanderingTrader.name",texture:"hordes:textures/entity/zombie_wandering_trader.png"} with chance of 0.75
+2025-11-25 23:15:02,806 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.pillager to entity.minecraft.zombie_villager{Attributes:[{Base:24.0f,Name:"generic.max_health"}],VillagerData:{type:"none"},chat_name:"entity.hordes.ZombiePillager.name",texture:"hordes:textures/entity/zombie_pillager.png"} with chance of 0.75
+2025-11-25 23:15:02,807 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.vindicator to entity.minecraft.zombie_villager{Attributes:[{Base:24.0f,Name:"generic.max_health"}],VillagerData:{type:"none"},chat_name:"entity.hordes.ZombieVindicator.name",texture:"hordes:textures/entity/zombie_vindicator.png"} with chance of 0.35
+2025-11-25 23:15:02,807 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.evoker to entity.minecraft.zombie_villager{Attributes:[{Base:24.0f,Name:"generic.max_health"}],VillagerData:{type:"none"},chat_name:"entity.hordes.ZombieEvoker.name",texture:"hordes:textures/entity/zombie_evoker.png"} with chance of 0.5
+2025-11-25 23:15:02,808 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.illusioner to entity.minecraft.zombie_villager{Attributes:[{Base:32.0f,Name:"generic.max_health"}],VillagerData:{type:"none"},chat_name:"entity.hordes.ZombieIllusioner.name",texture:"hordes:textures/entity/zombie_illusioner.png"} with chance of 0.15
+2025-11-25 23:15:02,808 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded conversion entity.minecraft.witch to entity.minecraft.zombie_villager{Attributes:[{Base:26.0f,Name:"generic.max_health"}],VillagerData:{type:"none"},chat_name:"entity.hordes.ZombieWitch.name",texture:"hordes:textures/entity/zombie_witch.png"} with chance of 0.25
+2025-11-25 23:15:02,809 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading immunity item list
+2025-11-25 23:15:02,812 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading immunity item list hordes:immunity_items
+2025-11-25 23:15:02,813 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded immunity item minecraft:enchanted_golden_apple with duration 150
+2025-11-25 23:15:02,813 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading wearables protection list
+2025-11-25 23:15:02,813 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loading wearables protection list hordes:immune_wearables
+2025-11-25 23:15:02,815 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:leather_boots with modifier 0.95
+2025-11-25 23:15:02,818 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:leather_leggings with modifier 0.95
+2025-11-25 23:15:02,819 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:leather_chestplate with modifier 0.95
+2025-11-25 23:15:02,819 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:leather_helmet with modifier 0.95
+2025-11-25 23:15:02,819 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:chainmail_boots with modifier 0.95
+2025-11-25 23:15:02,819 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:chainmail_leggings with modifier 0.95
+2025-11-25 23:15:02,820 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:chainmail_chestplate with modifier 0.95
+2025-11-25 23:15:02,820 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:chainmail_helmet with modifier 0.95
+2025-11-25 23:15:02,820 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:iron_boots with modifier 0.9
+2025-11-25 23:15:02,821 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:iron_leggings with modifier 0.9
+2025-11-25 23:15:02,822 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:iron_chestplate with modifier 0.9
+2025-11-25 23:15:02,822 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:iron_helmet with modifier 0.9
+2025-11-25 23:15:02,825 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:golden_boots with modifier 0.9
+2025-11-25 23:15:02,826 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:golden_leggings with modifier 0.9
+2025-11-25 23:15:02,826 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:golden_chestplate with modifier 0.9
+2025-11-25 23:15:02,826 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:golden_helmet with modifier 0.9
+2025-11-25 23:15:02,826 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:diamond_boots with modifier 0.86
+2025-11-25 23:15:02,827 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:diamond_leggings with modifier 0.86
+2025-11-25 23:15:02,827 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:diamond_chestplate with modifier 0.86
+2025-11-25 23:15:02,827 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:diamond_helmet with modifier 0.86
+2025-11-25 23:15:02,828 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:netherite_boots with modifier 0.82
+2025-11-25 23:15:02,828 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:netherite_leggings with modifier 0.82
+2025-11-25 23:15:02,829 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:netherite_chestplate with modifier 0.82
+2025-11-25 23:15:02,829 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:netherite_helmet with modifier 0.82
+2025-11-25 23:15:02,829 [32mINFO [m [m[Worker-Main-5][m [mhordes.logInfo(37)[m: Loaded wearable protection minecraft:turtle_helmet with modifier 0.75
+2025-11-25 23:15:04,588 [32mINFO [m [m[main][m [mc.o.i.ImmersiveWeathering.rebuild(153)[m: Loaded 71 block growths configurations
+2025-11-25 23:15:04,597 [32mINFO [m [m[main][m [mc.o.i.ImmersiveWeathering.rebuild(76)[m: Loaded 12 liquid generators configurations
+2025-11-25 23:15:05,384 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(150)[m: Starting minecraft server version 1.18.2
+2025-11-25 23:15:05,384 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(155)[m: Loading properties
+2025-11-25 23:15:05,385 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(172)[m: Default game type: SURVIVAL
+2025-11-25 23:15:05,385 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129793_(1286)[m: Generating keypair
+2025-11-25 23:15:05,600 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(183)[m: Starting Minecraft server on *:25565
+2025-11-25 23:15:05,665 [32mINFO [m [m[Server thread][m [mn.m.s.n.ServerConnectionListener.m_9711_(79)[m: Using epoll channel type
+2025-11-25 23:15:06,010 [33mWARN [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(195)[m: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+2025-11-25 23:15:06,012 [33mWARN [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(196)[m: The server will make no attempt to authenticate usernames. Beware.
+2025-11-25 23:15:06,014 [33mWARN [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(197)[m: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+2025-11-25 23:15:06,016 [33mWARN [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(198)[m: To change this, set "online-mode" to "true" in the server.properties file.
+2025-11-25 23:15:06,323 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: This server is running Mohist version 1.18.2-dev (MC: 1.18.2) (Implementing API version 1.18.2-R0.1-SNAPSHOT, Forge version 40.3.10)
+2025-11-25 23:15:08,864 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: Debug logging is enabled
+2025-11-25 23:15:08,868 [32mINFO [m [m[Server thread][m [m.playerSample(274)[m: Server Ping Player Sample Count: 12
+2025-11-25 23:15:08,873 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: Using 4 threads for Netty based IO
+2025-11-25 23:15:11,309 [32mINFO [m [m[Server thread][m [mm.m.c.Clearlag.publish(36)[m: [ClearLag] Loading ClearLag v3.2.2
+2025-11-25 23:15:11,309 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+2025-11-25 23:15:11,315 [32mINFO [m [m[Server thread][m [mn.s.b.SRBukkitBootstrap.publish(36)[m: [SkinsRestorer] Loading SkinsRestorer v15.9.0
+2025-11-25 23:15:11,316 [32mINFO [m [m[Server thread][m [mo.p.c.ChunkyBukkit.publish(36)[m: [Chunky] Loading Chunky v1.3.146
+2025-11-25 23:15:11,326 [32mINFO [m [m[Server thread][m [mn.s.b.SRBukkitBootstrap.publish(36)[m: [SkinsRestorer] Enabling SkinsRestorer v15.9.0
+2025-11-25 23:15:19,763 [32mINFO [m [m[Server thread][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1mRunning on Minecraft [33;1m1.18.2[32;1m.[0;39m
+2025-11-25 23:15:22,362 [33mWARN [m [m[Server thread][m [mMinecraft.publish(34)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[33;1m[33;1mPlease update your Java runtime to at least Java 21 (your version is 17).[0;39m
+2025-11-25 23:15:22,363 [33mWARN [m [m[Server thread][m [mMinecraft.publish(34)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[33;1m[33;1mAt some point in the future, SkinsRestorer will no longer be compatible with this version of Java.[0;39m
+2025-11-25 23:15:22,458 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(224)[m: Preparing level "world"
+2025-11-25 23:15:23,027 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129940_(601)[m: Preparing start region for dimension minecraft:overworld
+2025-11-25 23:15:26,510 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,540 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,604 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,655 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,687 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,729 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,786 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:26,844 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:27,048 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:27,552 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:28,052 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:28,550 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:29,035 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:37,997 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,002 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,003 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,004 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,006 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,010 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,010 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,011 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,013 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,014 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,018 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,019 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,020 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,021 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,025 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,029 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,030 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,037 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:38,534 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 3%
+2025-11-25 23:15:39,034 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 10%
+2025-11-25 23:15:40,160 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 79%
+2025-11-25 23:15:40,162 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 79%
+2025-11-25 23:15:40,230 [32mINFO [m [m[Server thread][m [mn.m.s.l.p.LoggerChunkProgressListener.m_7646_(55)[m: Time elapsed: 17196 ms
+2025-11-25 23:15:40,328 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129940_(601)[m: Preparing start region for dimension minecraft:the_end
+2025-11-25 23:15:40,673 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:40,837 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,157 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,160 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,166 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,167 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,167 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,170 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,171 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,174 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,175 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,176 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,178 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,180 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,181 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,181 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,182 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,183 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,331 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:49,833 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:50,331 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:50,835 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 1%
+2025-11-25 23:15:51,348 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 4%
+2025-11-25 23:15:51,831 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 10%
+2025-11-25 23:15:52,331 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 22%
+2025-11-25 23:15:52,830 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 36%
+2025-11-25 23:15:53,384 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 44%
+2025-11-25 23:15:53,831 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 68%
+2025-11-25 23:15:54,331 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 88%
+2025-11-25 23:15:54,519 [32mINFO [m [m[Server thread][m [mn.m.s.l.p.LoggerChunkProgressListener.m_7646_(55)[m: Time elapsed: 14189 ms
+2025-11-25 23:15:54,521 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129940_(601)[m: Preparing start region for dimension minecraft:the_nether
+2025-11-25 23:15:55,039 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:55,048 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:55,524 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:56,042 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:56,522 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:57,029 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:57,556 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:15:58,022 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 1%
+2025-11-25 23:15:58,531 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 1%
+2025-11-25 23:15:59,043 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 3%
+2025-11-25 23:15:59,527 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 4%
+2025-11-25 23:16:00,028 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 6%
+2025-11-25 23:16:00,548 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 7%
+2025-11-25 23:16:01,037 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 9%
+2025-11-25 23:16:01,612 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 11%
+2025-11-25 23:16:02,042 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 14%
+2025-11-25 23:16:02,527 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 15%
+2025-11-25 23:16:03,022 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 18%
+2025-11-25 23:16:03,549 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 21%
+2025-11-25 23:16:04,023 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 23%
+2025-11-25 23:16:04,540 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 25%
+2025-11-25 23:16:05,028 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 27%
+2025-11-25 23:16:05,523 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 31%
+2025-11-25 23:16:06,022 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 32%
+2025-11-25 23:16:06,535 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 34%
+2025-11-25 23:16:07,026 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 37%
+2025-11-25 23:16:07,562 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 42%
+2025-11-25 23:16:08,034 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 43%
+2025-11-25 23:16:08,522 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 47%
+2025-11-25 23:16:09,034 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 50%
+2025-11-25 23:16:09,522 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 54%
+2025-11-25 23:16:10,035 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 56%
+2025-11-25 23:16:10,540 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 58%
+2025-11-25 23:16:11,033 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 62%
+2025-11-25 23:16:11,528 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 65%
+2025-11-25 23:16:12,039 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 69%
+2025-11-25 23:16:12,526 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 72%
+2025-11-25 23:16:13,034 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 75%
+2025-11-25 23:16:13,525 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 80%
+2025-11-25 23:16:14,030 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 83%
+2025-11-25 23:16:14,524 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 86%
+2025-11-25 23:16:15,021 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 90%
+2025-11-25 23:16:15,534 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 93%
+2025-11-25 23:16:16,043 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 98%
+2025-11-25 23:16:16,167 [32mINFO [m [m[Server thread][m [mn.m.s.l.p.LoggerChunkProgressListener.m_7646_(55)[m: Time elapsed: 21646 ms
+2025-11-25 23:16:16,170 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129940_(601)[m: Preparing start region for dimension lostcities:lostcity
+2025-11-25 23:16:16,574 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:16,740 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:17,182 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:17,717 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:18,206 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:18,975 [33mWARN [m [m[Worker-Main-5][m [mn.m.w.l.l.h.UniformHeight.m_142233_(43)[m: Empty height range: [6 above bottom--1 absolute]
+2025-11-25 23:16:19,005 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:19,177 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:19,678 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:20,172 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:20,711 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:21,176 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 0%
+2025-11-25 23:16:21,679 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 1%
+2025-11-25 23:16:22,450 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 1%
+2025-11-25 23:16:22,695 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 2%
+2025-11-25 23:16:23,171 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 2%
+2025-11-25 23:16:23,674 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 3%
+2025-11-25 23:16:24,172 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 4%
+2025-11-25 23:16:24,732 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 4%
+2025-11-25 23:16:25,176 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 5%
+2025-11-25 23:16:25,680 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 6%
+2025-11-25 23:16:26,199 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 7%
+2025-11-25 23:16:26,680 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 8%
+2025-11-25 23:16:27,175 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 9%
+2025-11-25 23:16:27,673 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 10%
+2025-11-25 23:16:28,178 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 11%
+2025-11-25 23:16:28,679 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 11%
+2025-11-25 23:16:29,178 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 13%
+2025-11-25 23:16:29,679 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 14%
+2025-11-25 23:16:30,191 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 15%
+2025-11-25 23:16:30,692 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 16%
+2025-11-25 23:16:31,338 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 17%
+2025-11-25 23:16:31,714 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 17%
+2025-11-25 23:16:32,182 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 18%
+2025-11-25 23:16:32,706 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 19%
+2025-11-25 23:16:33,185 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 21%
+2025-11-25 23:16:33,672 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 22%
+2025-11-25 23:16:34,208 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 22%
+2025-11-25 23:16:34,675 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 24%
+2025-11-25 23:16:35,214 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 25%
+2025-11-25 23:16:35,672 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 26%
+2025-11-25 23:16:36,192 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 27%
+2025-11-25 23:16:36,672 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 29%
+2025-11-25 23:16:37,192 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 30%
+2025-11-25 23:16:37,675 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 32%
+2025-11-25 23:16:38,173 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 33%
+2025-11-25 23:16:38,704 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 33%
+2025-11-25 23:16:39,175 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 35%
+2025-11-25 23:16:39,798 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 36%
+2025-11-25 23:16:40,189 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 37%
+2025-11-25 23:16:40,687 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 38%
+2025-11-25 23:16:41,201 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 39%
+2025-11-25 23:16:41,678 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 41%
+2025-11-25 23:16:42,191 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 42%
+2025-11-25 23:16:42,677 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 43%
+2025-11-25 23:16:43,173 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 44%
+2025-11-25 23:16:43,674 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 45%
+2025-11-25 23:16:44,203 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 47%
+2025-11-25 23:16:44,690 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 48%
+2025-11-25 23:16:45,197 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 50%
+2025-11-25 23:16:45,677 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 51%
+2025-11-25 23:16:46,172 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 54%
+2025-11-25 23:16:46,677 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 55%
+2025-11-25 23:16:47,175 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 56%
+2025-11-25 23:16:47,672 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 56%
+2025-11-25 23:16:48,172 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 58%
+2025-11-25 23:16:48,702 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 59%
+2025-11-25 23:16:49,173 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 61%
+2025-11-25 23:16:49,676 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 63%
+2025-11-25 23:16:50,208 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 64%
+2025-11-25 23:16:50,687 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 66%
+2025-11-25 23:16:51,185 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 68%
+2025-11-25 23:16:51,720 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 68%
+2025-11-25 23:16:52,172 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 70%
+2025-11-25 23:16:52,684 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 72%
+2025-11-25 23:16:53,172 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:55,891 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:55,892 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:55,893 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:55,893 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:55,893 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 73%
+2025-11-25 23:16:56,219 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 74%
+2025-11-25 23:16:56,680 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 75%
+2025-11-25 23:16:57,175 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 77%
+2025-11-25 23:16:57,677 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 78%
+2025-11-25 23:16:58,197 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 79%
+2025-11-25 23:16:58,679 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 82%
+2025-11-25 23:16:59,195 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 83%
+2025-11-25 23:16:59,674 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 84%
+2025-11-25 23:17:00,172 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 86%
+2025-11-25 23:17:00,674 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 88%
+2025-11-25 23:17:01,172 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 89%
+2025-11-25 23:17:01,674 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 90%
+2025-11-25 23:17:02,181 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 92%
+2025-11-25 23:17:02,676 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 93%
+2025-11-25 23:17:03,175 [32mINFO [m [m[Worker-Main-6][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 96%
+2025-11-25 23:17:03,719 [32mINFO [m [m[Worker-Main-4][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 97%
+2025-11-25 23:17:04,171 [32mINFO [m [m[Worker-Main-5][m [mn.m.s.l.p.LoggerChunkProgressListener.m_5511_(44)[m: Preparing spawn area: 99%
+2025-11-25 23:17:04,349 [32mINFO [m [m[Server thread][m [mn.m.s.l.p.LoggerChunkProgressListener.m_7646_(55)[m: Time elapsed: 48178 ms
+2025-11-25 23:17:04,351 [32mINFO [m [m[Server thread][m [mm.m.c.Clearlag.publish(36)[m: [ClearLag] Enabling ClearLag v3.2.2
+2025-11-25 23:17:04,391 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Using version-adapter: LatestVersionAdapter
+2025-11-25 23:17:04,412 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Config not found. Generating default config...
+2025-11-25 23:17:04,554 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Loading modules...
+2025-11-25 23:17:04,560 [33mWARN [m [m[Server thread][m [mMinecraft.publish(34)[m: [ClearLag] Clearlag failed to use the internal TPS tracker during initialization. Reverted to estimation... (net.minecraft.server.v1_18_R2.MinecraftServer)
+2025-11-25 23:17:04,562 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Modules enabed, loading config values
+2025-11-25 23:17:04,572 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Modules have been loaded!
+2025-11-25 23:17:04,582 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Clearlag is now enabled!
+2025-11-25 23:17:04,582 [32mINFO [m [m[Thread-13][m [mMinecraft.publish(36)[m: [ClearLag] Checking for updates compatible with your bukkit version [1.18]...
+2025-11-25 23:17:04,583 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+2025-11-25 23:17:04,798 [32mINFO [m [m[Thread-13][m [mMinecraft.publish(36)[m: [ClearLag] No updates found!
+2025-11-25 23:17:05,374 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] SQLite Setup finished
+2025-11-25 23:17:05,601 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] No supported permissions system found! Permissions are disabled!
+2025-11-25 23:17:06,202 [33mWARN [m [m[Server thread][m [mf.x.a.AuthMe.publish(34)[m: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+2025-11-25 23:17:06,774 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+2025-11-25 23:17:06,776 [32mINFO [m [m[Server thread][m [mo.p.c.ChunkyBukkit.publish(36)[m: [Chunky] Enabling Chunky v1.3.146
+2025-11-25 23:17:06,902 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: Server permissions file permissions.yml is empty, ignoring it
+2025-11-25 23:17:06,941 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_7038_(228)[m: Done (104.567s)! For help, type "help"
+2025-11-25 23:17:06,990 [32mINFO [m [m[Server thread][m [mn.m.s.p.PermissionAPI.initializePermissionAPI(130)[m: Successfully initialized permission handler forge:default_handler
+2025-11-25 23:17:06,992 [33mWARN [m [m[Server thread][m [mvoicechat.log(53)[m: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+2025-11-25 23:17:07,004 [32mINFO [m [m[VoiceChatServerThread][m [mvoicechat.log(53)[m: [voicechat] Voice host is 'iraq-equity.gl.at.ply.gg:13406'
+2025-11-25 23:17:07,028 [32mINFO [m [m[VoiceChatServerThread][m [mvoicechat.log(53)[m: [voicechat] Voice chat server started at port 13406
+2025-11-25 23:17:07,032 [32mINFO [m [m[Craft Scheduler Thread - 3][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+2025-11-25 23:17:07,035 [33mWARN [m [m[Craft Scheduler Thread - 3][m [mf.x.a.AuthMe.publish(34)[m: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+2025-11-25 23:17:07,037 [32mINFO [m [m[Craft Scheduler Thread - 3][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+2025-11-25 23:17:07,098 [33mWARN [m [m[Craft Scheduler Thread - 3][m [mf.x.a.AuthMe.publish(34)[m: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+2025-11-25 23:17:07,142 [32mINFO [m [m[Server thread][m [mn.m.s.d.DedicatedServer.m_6352_(656)[m: Stopping the server
+2025-11-25 23:17:07,145 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+2025-11-25 23:17:07,151 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m
+2025-11-25 23:17:07,152 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |   SkinsRestorer  |[0;39m
+2025-11-25 23:17:07,152 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |------------------|[0;39m
+2025-11-25 23:17:07,152 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |  [34;1m[4m[21mStandalone Mode[0;39m[32;1m |[0;39m
+2025-11-25 23:17:07,153 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m
+2025-11-25 23:17:07,153 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+2025-11-25 23:17:07,153 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Version: [32;1m15.9.0[0;39m
+2025-11-25 23:17:07,154 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Commit: [32;1m1565b8f[0;39m
+2025-11-25 23:17:07,154 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    This is the latest version![0;39m
+2025-11-25 23:17:07,154 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+2025-11-25 23:17:07,154 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mDo you have issues? Read our troubleshooting guide: [33;1mhttps://skinsrestorer.net/docs/troubleshooting[0;39m
+2025-11-25 23:17:07,155 [32mINFO [m [m[Craft Scheduler Thread - 0][m [mColouredConsoleSender.sendMessage(55)[m: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mWant to support SkinsRestorer? Consider donating: [33;1mhttps://skinsrestorer.net/donate[0;39m
+2025-11-25 23:17:07,199 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_7041_(737)[m: Stopping server
+2025-11-25 23:17:07,200 [32mINFO [m [m[Server thread][m [mo.p.c.ChunkyBukkit.publish(36)[m: [Chunky] Disabling Chunky v1.3.146
+2025-11-25 23:17:07,212 [32mINFO [m [m[Server thread][m [mn.s.b.SRBukkitBootstrap.publish(36)[m: [SkinsRestorer] Disabling SkinsRestorer v15.9.0
+2025-11-25 23:17:07,215 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] Disabling AuthMe v5.6.0-bCUSTOM
+2025-11-25 23:17:07,223 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] Waiting for 0 tasks to finish
+2025-11-25 23:17:07,224 [32mINFO [m [m[Server thread][m [mf.x.a.AuthMe.publish(36)[m: [AuthMe] AuthMe 5.6.0-bCUSTOM disabled!
+2025-11-25 23:17:07,225 [32mINFO [m [m[Server thread][m [mm.m.c.Clearlag.publish(36)[m: [ClearLag] Disabling ClearLag v3.2.2
+2025-11-25 23:17:07,225 [32mINFO [m [m[Server thread][m [mMinecraft.publish(36)[m: [ClearLag] Clearlag is now disabled!
+2025-11-25 23:17:07,227 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_7041_(749)[m: Saving players
+2025-11-25 23:17:07,328 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_7041_(755)[m: Saving worlds
+2025-11-25 23:17:15,430 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(673)[m: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+2025-11-25 23:17:19,055 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(673)[m: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+2025-11-25 23:17:19,067 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(673)[m: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+2025-11-25 23:17:20,408 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(673)[m: Saving chunks for level 'ServerLevel[world]'/lostcities:lostcity
+2025-11-25 23:17:23,601 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(694)[m: ThreadedAnvilChunkStorage (world): All chunks are saved
+2025-11-25 23:17:23,602 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(694)[m: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+2025-11-25 23:17:23,602 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(694)[m: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+2025-11-25 23:17:23,603 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(694)[m: ThreadedAnvilChunkStorage (lostcity): All chunks are saved
+2025-11-25 23:17:23,603 [32mINFO [m [m[Server thread][m [mn.m.s.MinecraftServer.m_129885_(697)[m: ThreadedAnvilChunkStorage: All dimensions are saved
